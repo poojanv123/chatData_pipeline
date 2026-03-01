@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: chatData
+    schema: chatData
+    tables:
+      - name: Messages
+      - name: Statuses
+      - name: stg_statuses
